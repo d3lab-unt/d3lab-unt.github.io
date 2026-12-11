@@ -834,3 +834,8 @@ footer.site-footer hr {
 .social-icon.social-icon-scholar:hover { background: #1a5fd0; color: #fff; }
 .social-icon.social-icon-email { background: #ea4335; color: #fff; }
 .social-icon.social-icon-email:hover { background: #c5221f; color: #fff; }
+
+/* Grant / Award news */
+.badge-award { background: #fdf3d7; color: #8a5a00; }
+.news-card.news-award { border-left-color: #c98a00; }
+.timeline-dot.dot-award { background: #c98a00; }
